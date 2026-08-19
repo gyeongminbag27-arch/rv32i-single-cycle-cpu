@@ -1,0 +1,17 @@
+.Xil/
+*.cache/
+*.gen/
+*.runs/
+*.sim/
+*.ip_user_files/
+
+*.jou
+*.log
+*.str
+
+*.bit
+*.bin
+*.ltx
+
+Thumbs.db
+.DS_Store
